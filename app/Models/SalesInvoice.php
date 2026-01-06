@@ -94,7 +94,7 @@ class SalesInvoice extends Model
         }
     }
 
-    protected static function validateWarehouseStock($salesOrder)
+    public static function validateWarehouseStock($salesOrder)
     {
         foreach ($salesOrder->details as $detail) {
             $stokGudang = WarehouseStock::where('product_id', $detail->product_id)

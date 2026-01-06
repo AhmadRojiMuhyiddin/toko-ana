@@ -32,7 +32,7 @@ app('router')->setCompiledRoutes(
         array (
           0 => 
           array (
-            '_route' => 'generated::JwXz8vW48EIbYaF4',
+            '_route' => 'generated::MO6IqOT9exQHz0iy',
           ),
           1 => NULL,
           2 => 
@@ -52,7 +52,7 @@ app('router')->setCompiledRoutes(
         array (
           0 => 
           array (
-            '_route' => 'generated::mjjxAYgKmhfddQBf',
+            '_route' => 'generated::Uimt1T8upiBAiqWQ',
           ),
           1 => NULL,
           2 => 
@@ -91,7 +91,7 @@ app('router')->setCompiledRoutes(
         array (
           0 => 
           array (
-            '_route' => 'generated::F0EUhz2dfcAG93ws',
+            '_route' => 'generated::9z1qw62sS5CPOe0W',
           ),
           1 => NULL,
           2 => 
@@ -131,7 +131,7 @@ app('router')->setCompiledRoutes(
         array (
           0 => 
           array (
-            '_route' => 'generated::cjza5VFp0uXbnfQE',
+            '_route' => 'generated::8Q0AS6jBmRBjaZwY',
           ),
           1 => NULL,
           2 => 
@@ -571,7 +571,7 @@ app('router')->setCompiledRoutes(
         array (
           0 => 
           array (
-            '_route' => 'generated::VgSqzC8k9lLD0pm4',
+            '_route' => 'generated::BAviatr4bz65rA49',
           ),
           1 => NULL,
           2 => 
@@ -608,7 +608,7 @@ app('router')->setCompiledRoutes(
     ),
     2 => 
     array (
-      0 => '{^(?|/livewire/preview\\-file/([^/]++)(*:39)|/transaction/(?|purchases(?|/detail/([^/]++)(*:90)|\\-receipts/detail/([^/]++)(*:123))|sales\\-(?|orders/detail/([^/]++)(*:164)|invoices/detail/([^/]++)(*:196)))|/storage/(.*)(*:219))/?$}sDu',
+      0 => '{^(?|/livewire/preview\\-file/([^/]++)(*:39)|/transaction/(?|p(?|urchases(?|/detail/([^/]++)(*:93)|\\-receipts/detail/([^/]++)(*:126))|ayment/([^/]++)(*:150))|sales\\-(?|orders/detail/([^/]++)(*:191)|invoices/detail/([^/]++)(*:223)))|/storage/(.*)(*:246))/?$}sDu',
     ),
     3 => 
     array (
@@ -635,7 +635,7 @@ app('router')->setCompiledRoutes(
           6 => NULL,
         ),
       ),
-      90 => 
+      93 => 
       array (
         0 => 
         array (
@@ -658,7 +658,7 @@ app('router')->setCompiledRoutes(
           6 => NULL,
         ),
       ),
-      123 => 
+      126 => 
       array (
         0 => 
         array (
@@ -681,7 +681,30 @@ app('router')->setCompiledRoutes(
           6 => NULL,
         ),
       ),
-      164 => 
+      150 => 
+      array (
+        0 => 
+        array (
+          0 => 
+          array (
+            '_route' => 'transaction.payment',
+          ),
+          1 => 
+          array (
+            0 => 'id',
+          ),
+          2 => 
+          array (
+            'GET' => 0,
+            'HEAD' => 1,
+          ),
+          3 => NULL,
+          4 => false,
+          5 => true,
+          6 => NULL,
+        ),
+      ),
+      191 => 
       array (
         0 => 
         array (
@@ -704,7 +727,7 @@ app('router')->setCompiledRoutes(
           6 => NULL,
         ),
       ),
-      196 => 
+      223 => 
       array (
         0 => 
         array (
@@ -727,7 +750,7 @@ app('router')->setCompiledRoutes(
           6 => NULL,
         ),
       ),
-      219 => 
+      246 => 
       array (
         0 => 
         array (
@@ -796,7 +819,7 @@ app('router')->setCompiledRoutes(
       'waitSeconds' => NULL,
       'withTrashed' => false,
     ),
-    'generated::JwXz8vW48EIbYaF4' => 
+    'generated::MO6IqOT9exQHz0iy' => 
     array (
       'methods' => 
       array (
@@ -808,7 +831,7 @@ app('router')->setCompiledRoutes(
       array (
         'uses' => 'Livewire\\Mechanisms\\FrontendAssets\\FrontendAssets@returnJavaScriptAsFile',
         'controller' => 'Livewire\\Mechanisms\\FrontendAssets\\FrontendAssets@returnJavaScriptAsFile',
-        'as' => 'generated::JwXz8vW48EIbYaF4',
+        'as' => 'generated::MO6IqOT9exQHz0iy',
       ),
       'fallback' => false,
       'defaults' => 
@@ -824,7 +847,7 @@ app('router')->setCompiledRoutes(
       'waitSeconds' => NULL,
       'withTrashed' => false,
     ),
-    'generated::mjjxAYgKmhfddQBf' => 
+    'generated::Uimt1T8upiBAiqWQ' => 
     array (
       'methods' => 
       array (
@@ -836,7 +859,7 @@ app('router')->setCompiledRoutes(
       array (
         'uses' => 'Livewire\\Mechanisms\\FrontendAssets\\FrontendAssets@maps',
         'controller' => 'Livewire\\Mechanisms\\FrontendAssets\\FrontendAssets@maps',
-        'as' => 'generated::mjjxAYgKmhfddQBf',
+        'as' => 'generated::Uimt1T8upiBAiqWQ',
       ),
       'fallback' => false,
       'defaults' => 
@@ -907,7 +930,7 @@ app('router')->setCompiledRoutes(
       'waitSeconds' => NULL,
       'withTrashed' => false,
     ),
-    'generated::F0EUhz2dfcAG93ws' => 
+    'generated::9z1qw62sS5CPOe0W' => 
     array (
       'methods' => 
       array (
@@ -917,7 +940,7 @@ app('router')->setCompiledRoutes(
       'uri' => 'up',
       'action' => 
       array (
-        'uses' => 'O:55:"Laravel\\SerializableClosure\\UnsignedSerializableClosure":1:{s:12:"serializable";O:46:"Laravel\\SerializableClosure\\Serializers\\Native":5:{s:3:"use";a:0:{}s:8:"function";s:853:"function () {
+        'uses' => 'O:55:"Laravel\\SerializableClosure\\UnsignedSerializableClosure":1:{s:12:"serializable";O:46:"Laravel\\SerializableClosure\\Serializers\\Native":5:{s:3:"use";a:0:{}s:8:"function";s:840:"function () {
                     $exception = null;
 
                     try {
@@ -932,11 +955,11 @@ app('router')->setCompiledRoutes(
                         $exception = $e->getMessage();
                     }
 
-                    return response(\\Illuminate\\Support\\Facades\\View::file(\'C:\\\\Users\\\\Rahmadahya\\\\Downloads\\\\Toko Ana\\\\Toko Ana\\\\vendor\\\\laravel\\\\framework\\\\src\\\\Illuminate\\\\Foundation\\\\Configuration\'.\'/../resources/health-up.blade.php\', [
+                    return response(\\Illuminate\\Support\\Facades\\View::file(\'/Users/ahmadroji/aplikasi tugas akhir/Toko Ana/vendor/laravel/framework/src/Illuminate/Foundation/Configuration\'.\'/../resources/health-up.blade.php\', [
                         \'exception\' => $exception,
                     ]), status: $exception ? 500 : 200);
-                }";s:5:"scope";s:54:"Illuminate\\Foundation\\Configuration\\ApplicationBuilder";s:4:"this";N;s:4:"self";s:32:"00000000000007850000000000000000";}}',
-        'as' => 'generated::F0EUhz2dfcAG93ws',
+                }";s:5:"scope";s:54:"Illuminate\\Foundation\\Configuration\\ApplicationBuilder";s:4:"this";N;s:4:"self";s:32:"00000000000007860000000000000000";}}',
+        'as' => 'generated::9z1qw62sS5CPOe0W',
       ),
       'fallback' => false,
       'defaults' => 
@@ -991,7 +1014,7 @@ app('router')->setCompiledRoutes(
       'waitSeconds' => NULL,
       'withTrashed' => false,
     ),
-    'generated::cjza5VFp0uXbnfQE' => 
+    'generated::8Q0AS6jBmRBjaZwY' => 
     array (
       'methods' => 
       array (
@@ -1013,7 +1036,7 @@ app('router')->setCompiledRoutes(
         'where' => 
         array (
         ),
-        'as' => 'generated::cjza5VFp0uXbnfQE',
+        'as' => 'generated::8Q0AS6jBmRBjaZwY',
       ),
       'fallback' => false,
       'defaults' => 
@@ -1809,6 +1832,44 @@ app('router')->setCompiledRoutes(
       'waitSeconds' => NULL,
       'withTrashed' => false,
     ),
+    'transaction.payment' => 
+    array (
+      'methods' => 
+      array (
+        0 => 'GET',
+        1 => 'HEAD',
+      ),
+      'uri' => 'transaction/payment/{id}',
+      'action' => 
+      array (
+        'middleware' => 
+        array (
+          0 => 'web',
+          1 => 'auth',
+        ),
+        'uses' => 'App\\Livewire\\IndexTransaction@__invoke',
+        'controller' => 'App\\Livewire\\IndexTransaction',
+        'as' => 'transaction.payment',
+        'namespace' => NULL,
+        'prefix' => '/transaction',
+        'where' => 
+        array (
+        ),
+      ),
+      'fallback' => false,
+      'defaults' => 
+      array (
+      ),
+      'wheres' => 
+      array (
+      ),
+      'bindingFields' => 
+      array (
+      ),
+      'lockSeconds' => NULL,
+      'waitSeconds' => NULL,
+      'withTrashed' => false,
+    ),
     'report.report-products' => 
     array (
       'methods' => 
@@ -2004,7 +2065,7 @@ app('router')->setCompiledRoutes(
       'waitSeconds' => NULL,
       'withTrashed' => false,
     ),
-    'generated::VgSqzC8k9lLD0pm4' => 
+    'generated::BAviatr4bz65rA49' => 
     array (
       'methods' => 
       array (
@@ -2023,13 +2084,13 @@ app('router')->setCompiledRoutes(
         \\Illuminate\\Support\\Facades\\Auth::logout();
 
         return \\redirect(\'/\');
-    }";s:5:"scope";s:37:"Illuminate\\Routing\\RouteFileRegistrar";s:4:"this";N;s:4:"self";s:32:"000000000000078e0000000000000000";}}',
+    }";s:5:"scope";s:37:"Illuminate\\Routing\\RouteFileRegistrar";s:4:"this";N;s:4:"self";s:32:"000000000000078f0000000000000000";}}',
         'namespace' => NULL,
         'prefix' => '',
         'where' => 
         array (
         ),
-        'as' => 'generated::VgSqzC8k9lLD0pm4',
+        'as' => 'generated::BAviatr4bz65rA49',
       ),
       'fallback' => false,
       'defaults' => 
@@ -2093,13 +2154,13 @@ app('router')->setCompiledRoutes(
       'uri' => 'storage/{path}',
       'action' => 
       array (
-        'uses' => 'O:55:"Laravel\\SerializableClosure\\UnsignedSerializableClosure":1:{s:12:"serializable";O:46:"Laravel\\SerializableClosure\\Serializers\\Native":5:{s:3:"use";a:3:{s:4:"disk";s:5:"local";s:6:"config";a:5:{s:6:"driver";s:5:"local";s:4:"root";s:67:"C:\\Users\\Rahmadahya\\Downloads\\Toko Ana\\Toko Ana\\storage\\app/private";s:5:"serve";b:1;s:5:"throw";b:0;s:6:"report";b:0;}s:12:"isProduction";b:0;}s:8:"function";s:323:"function (\\Illuminate\\Http\\Request $request, string $path) use ($disk, $config, $isProduction) {
+        'uses' => 'O:55:"Laravel\\SerializableClosure\\UnsignedSerializableClosure":1:{s:12:"serializable";O:46:"Laravel\\SerializableClosure\\Serializers\\Native":5:{s:3:"use";a:3:{s:4:"disk";s:5:"local";s:6:"config";a:5:{s:6:"driver";s:5:"local";s:4:"root";s:66:"/Users/ahmadroji/aplikasi tugas akhir/Toko Ana/storage/app/private";s:5:"serve";b:1;s:5:"throw";b:0;s:6:"report";b:0;}s:12:"isProduction";b:0;}s:8:"function";s:323:"function (\\Illuminate\\Http\\Request $request, string $path) use ($disk, $config, $isProduction) {
                     return (new \\Illuminate\\Filesystem\\ServeFile(
                         $disk,
                         $config,
                         $isProduction
                     ))($request, $path);
-                }";s:5:"scope";s:47:"Illuminate\\Filesystem\\FilesystemServiceProvider";s:4:"this";N;s:4:"self";s:32:"00000000000007890000000000000000";}}',
+                }";s:5:"scope";s:47:"Illuminate\\Filesystem\\FilesystemServiceProvider";s:4:"this";N;s:4:"self";s:32:"000000000000078a0000000000000000";}}',
         'as' => 'storage.local',
       ),
       'fallback' => false,

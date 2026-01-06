@@ -12,9 +12,40 @@ class SalesInvoiceDetail extends BaseComponent
 {
     public $id;
 
+    public $snapToken;
+
+    public $paymentButton;
+
     public function mount($id)
     {
         $this->id = $id;
+
+        $detail = ModelsSalesInvoiceDetail::where('id', $id)
+            ->first();
+
+        $status = SalesInvoice::where('id', $detail->sales_invoice_id)->first();
+
+        $this->paymentButton = $status->status_bayar;
+
+        // $this->paymentButton = $detail->status_b
+
+        // Set your Merchant Server Key
+        \Midtrans\Config::$serverKey = config('midtrans.serverKey');
+        // Set to Development/Sandbox Environment (default). Set to true for Production Environment (accept real transaction).
+        \Midtrans\Config::$isProduction = false;
+        // Set sanitization on (default)
+        \Midtrans\Config::$isSanitized = true;
+        // Set 3DS transaction for credit card to true
+        \Midtrans\Config::$is3ds = true;
+
+        $params = array(
+            'transaction_details' => array(
+                'order_id' => rand(),
+                'gross_amount' => $detail->subtotal,
+            )
+        );
+
+        $this->snapToken = \Midtrans\Snap::getSnapToken($params);
     }
 
     public function print()
@@ -39,6 +70,11 @@ class SalesInvoiceDetail extends BaseComponent
         return response()->streamDownload(function () use ($pdf) {
             echo $pdf->stream();
         }, $filename);
+    }
+
+    public function create_payment()
+    {
+        $this->redirectRoute('transaction.payment', $this->id);
     }
 
     public function render()

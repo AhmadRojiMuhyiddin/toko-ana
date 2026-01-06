@@ -21,10 +21,12 @@ class SalesInvoice extends BaseComponent
             'tanggal' => 'Tanggal',
             'total_harga' => 'Total Harga',
             'keterangan' => 'Keterangan',
+            'status_bayar' => 'Status'
         ];
 
         $columnFormats = [
             'total_harga' => fn($row) => $this->format_rupiah($row->total_bayar),
+            'status_bayar' => fn($row) => $row->status_bayar == 1 ? 'SUDAH BAYAR' : 'BELUM BAYAR',
         ];
 
         $cellClass = function ($row, $field) {
@@ -35,7 +37,8 @@ class SalesInvoice extends BaseComponent
                 'tanggal',
                 'warehouse.nama_gudang',
                 'total_harga',
-                'keterangan'
+                'keterangan',
+                'status_bayar',
             ];
 
             if (in_array($field, $columnsWithClass)) {

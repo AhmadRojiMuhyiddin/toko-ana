@@ -4,6 +4,7 @@ namespace App\Livewire\Menu;
 
 use App\Livewire\BaseComponent;
 use App\Models\Customer;
+use App\Models\SalesInvoice;
 use App\Models\SalesOrder as ModelsSalesOrder;
 use App\Models\Warehouse;
 
@@ -94,6 +95,9 @@ class SalesOrder extends BaseComponent
 
         $this->executeSave(function () {
             $salesOrder = ModelsSalesOrder::findOrFail($this->editing['id']);
+
+            // VALIDASI STOCK
+            SalesInvoice::validateWarehouseStock($salesOrder);
 
             $salesOrder->update([
                 'customer_id' => $this->editing['customer_id'],
